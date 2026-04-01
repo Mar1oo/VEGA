@@ -44,7 +44,7 @@ VEGA 是一个基于 **iFlow CLI** 构建的智能化漏洞赏金挖掘系统，
 
 ```bash
 # 克隆仓库
-git clone https://github.com/vega-team/vega.git
+git clone https://github.com/Mar1oo/VEGA.git
 cd vega
 
 # 运行安装脚本
