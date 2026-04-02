@@ -43,8 +43,8 @@ VEGA Scout — FOFA 资产测绘模块
 """
 import requests, base64, json, os, time
 
-FOFA_EMAIL = "nsfofa@163.com"
-FOFA_KEY   = "843fc0fafa6d44e756aab4aacf75c2b9"
+FOFA_EMAIL = ""
+FOFA_KEY   = ""
 FOFA_URL   = "https://fofa.info/api/v1/search/all"
 
 def fofa_search(query: str, fields="host,ip,port,title,server,os,icp,domain,protocol,cert",
